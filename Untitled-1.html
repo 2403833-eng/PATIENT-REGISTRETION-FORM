@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patient Registration Form</title>
+
+<style>
+
+body{
+font-family: Arial;
+background-color:#f2f2f2;
+}
+
+.container{
+width:600px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+h1{
+text-align:center;
+}
+
+.logo{
+display:block;
+margin:auto;
+width:120px;
+}
+
+label{
+font-weight:bold;
+}
+
+input, select, textarea{
+width:100%;
+padding:8px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.gender{
+width:auto;
+}
+
+.symptoms{
+width:auto;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.submit{
+background-color:green;
+color:white;
+}
+
+.reset{
+background-color:red;
+color:white;
+}
+
+fieldset{
+border:2px solid #ccc;
+padding:20px;
+}
+
+legend{
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://static.vecteezy.com/system/resources/previews/015/144/172/non_2x/digital-patient-form-icon-color-outline-vector.jpg" class="logo">
+
+<h1>Patient Registration Form</h1>
+
+<form>
+
+<fieldset>
+<legend>Patient Information</legend>
+
+<label>Patient Name</label><br>
+<input type="text" placeholder="Enter patient name"><br>
+
+<label>Email Address</label><br>
+<input type="email" placeholder="Enter email"><br>
+
+<label>Phone Number</label><br>
+<input type="tel" placeholder="Enter phone number"><br>
+
+<label>Date of Birth</label><br>
+<input type="date"><br>
+
+<label>Gender</label><br>
+<input type="radio" name="gender" class="gender"> Male
+<input type="radio" name="gender" class="gender"> Female
+<br><br>
+
+<label>Symptoms</label><br>
+<input type="checkbox" class="symptoms"> Fever<br>
+<input type="checkbox" class="symptoms"> Cough<br>
+<input type="checkbox" class="symptoms"> Headache<br>
+<input type="checkbox" class="symptoms"> Fatigue<br><br>
+
+<label>Department</label><br>
+<select>
+<option>General Medicine</option>
+<option>Pediatrics</option>
+<option>Surgery</option>
+<option>Dental</option>
+</select>
+
+<label>Additional Medical Notes</label><br>
+<textarea rows="4" placeholder="Enter notes"></textarea>
+
+<br>
+
+<button type="submit" class="submit">Submit</button>
+<button type="reset" class="reset">Reset</button>
+
+</fieldset>
+
+</form>
+
+</div>
+
+</body>
+</html>
